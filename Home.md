@@ -4,7 +4,7 @@ Hardware acceleration fungerer i VMware, og sikrer derfor noget højere fps.
 # 1.
 På AUs onthehub (https://aarhus.onthehub.com/) kan man finde download til VMWare. I søgefeltet tastes "vm", herefter kommer alle VMWare udgaver frem. Vi valgte at bruge VMWare Workstation 15.x Pro.
 
-![](https://imgur.com/a/2umiuYK)
+![](https://i.imgur.com/1XPaASb.png)
 
 OBS: Under installationen af VMWare skal computeren genstartes flere gange.
 
